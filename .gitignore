@@ -1,0 +1,45 @@
+# Go binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.o
+*.a
+
+# Build output directories
+bin/
+build/
+dist/
+.tmp/
+tmp/
+coverage/
+cover.out
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+
+# Vendor (if used locally)
+vendor/
+
+# Environment files
+.env
+.env.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Project-specific binaries
+AppCLI/app-cli
